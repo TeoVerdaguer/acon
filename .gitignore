@@ -1,0 +1,7 @@
+# MacOS files
+.DS_Store
+# Warp console
+WARP.md
+# Node modules
+node_modules
+package-lock.json
