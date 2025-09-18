@@ -1,3 +1,6 @@
+<img width="308" height="138" alt="acon" src="https://github.com/user-attachments/assets/e3343895-496a-4495-a129-fd05f34ffdf6" />
+
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
